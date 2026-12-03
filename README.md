@@ -1,3 +1,5 @@
+<!-- assets/hero.svg 由 tools/build-hero.mjs 生成：node tools/build-hero.mjs -->
+
 <div align="center">
   <img src="assets/hero.svg" width="500" alt="终端窗口里的 klarkxy：ASCII 名字，whoami、ls、cat motto.txt 的输出" />
 </div>
@@ -10,21 +12,21 @@
 
 ## `$ ls ~/projects --sort=stars`
 
-| 项目 | ★ | 语言 | 一句话 |
+| 项目 | Star | 语言 | 一句话 |
 | :-- | --: | :-- | :-- |
-| [open-console-gateway](https://github.com/klarkxy/open-console-gateway) · [文档](https://klarkxy.github.io/open-console-gateway/) | 100 | Rust | 本地 AI 订阅与 API 网关：统一管理多家服务商账号，为桌面应用和编程工具提供接口 |
-| [devin-zh-hans](https://github.com/klarkxy/devin-zh-hans) | 47 | Python | Devin Desktop 插件集合：简体中文界面等 |
-| [dsh-plugins](https://github.com/klarkxy/dsh-plugins) | 36 | TypeScript | DeepSeek Harness 的小型可独立安装插件 |
-| [no-stop-gpt](https://github.com/klarkxy/no-stop-gpt) | 33 | Skill | 这个 GPT 明明超强却过分慎重 |
-| [zhihu-search](https://github.com/klarkxy/zhihu-search) | 28 | Python | 知乎开放平台接口，官方 Zhihu CLI 的开源平替 |
-| [dsh-editor](https://github.com/klarkxy/dsh-editor) | 17 | TypeScript | 基于 DSH 的桌面写作应用：稿纸编辑、AI 写作辅助与可选插件 |
-| [dsh-spaces](https://github.com/klarkxy/dsh-spaces) | 16 | TypeScript | 像切 Discord 服务器一样切换 DSH 工作区 |
-| [minimax-vscode](https://github.com/klarkxy/minimax-vscode) | 15 | TypeScript | MiniMax Copilot 插件 |
-| [ds-dot](https://github.com/klarkxy/ds-dot) · [文档](https://klarkxy.github.io/ds-dot/) | 11 | TypeScript | Dorothy：常驻协调者插件，管工作区、会话、审批和提醒 |
-| [dsh-plugin-autoevo](https://github.com/klarkxy/dsh-plugin-autoevo) | 6 | TypeScript | 发现、探索、审查、升级。DSH，进化永不停歇！ |
-| [ai-gallery](https://github.com/klarkxy/ai-gallery) | 6 | JavaScript | Agent skill：从 AI 参考图库取姿势、深度、服装和人脸参考图 |
+| [open-console-gateway](https://github.com/klarkxy/open-console-gateway) · [文档](https://klarkxy.github.io/open-console-gateway/) | ![★](https://img.shields.io/github/stars/klarkxy/open-console-gateway?style=flat-square&label=%E2%98%85&color=238636&labelColor=161b22) | Rust | 本地 AI 订阅与 API 网关：统一管理多家服务商账号，为桌面应用和编程工具提供接口 |
+| [devin-zh-hans](https://github.com/klarkxy/devin-zh-hans) | ![★](https://img.shields.io/github/stars/klarkxy/devin-zh-hans?style=flat-square&label=%E2%98%85&color=238636&labelColor=161b22) | Python | Devin Desktop 插件集合：简体中文界面等 |
+| [dsh-plugins](https://github.com/klarkxy/dsh-plugins) | ![★](https://img.shields.io/github/stars/klarkxy/dsh-plugins?style=flat-square&label=%E2%98%85&color=238636&labelColor=161b22) | TypeScript | DeepSeek Harness 的小型可独立安装插件 |
+| [no-stop-gpt](https://github.com/klarkxy/no-stop-gpt) | ![★](https://img.shields.io/github/stars/klarkxy/no-stop-gpt?style=flat-square&label=%E2%98%85&color=238636&labelColor=161b22) | Skill | 这个 GPT 明明超强却过分慎重 |
+| [zhihu-search](https://github.com/klarkxy/zhihu-search) | ![★](https://img.shields.io/github/stars/klarkxy/zhihu-search?style=flat-square&label=%E2%98%85&color=238636&labelColor=161b22) | Python | 知乎开放平台接口，官方 Zhihu CLI 的开源平替 |
+| [dsh-editor](https://github.com/klarkxy/dsh-editor) | ![★](https://img.shields.io/github/stars/klarkxy/dsh-editor?style=flat-square&label=%E2%98%85&color=238636&labelColor=161b22) | TypeScript | 基于 DSH 的桌面写作应用：稿纸编辑、AI 写作辅助与可选插件 |
+| [dsh-spaces](https://github.com/klarkxy/dsh-spaces) | ![★](https://img.shields.io/github/stars/klarkxy/dsh-spaces?style=flat-square&label=%E2%98%85&color=238636&labelColor=161b22) | TypeScript | 像切 Discord 服务器一样切换 DSH 工作区 |
+| [minimax-vscode](https://github.com/klarkxy/minimax-vscode) | ![★](https://img.shields.io/github/stars/klarkxy/minimax-vscode?style=flat-square&label=%E2%98%85&color=238636&labelColor=161b22) | TypeScript | MiniMax Copilot 插件 |
+| [ds-dot](https://github.com/klarkxy/ds-dot) · [文档](https://klarkxy.github.io/ds-dot/) | ![★](https://img.shields.io/github/stars/klarkxy/ds-dot?style=flat-square&label=%E2%98%85&color=238636&labelColor=161b22) | TypeScript | Dorothy：常驻协调者插件，管工作区、会话、审批和提醒 |
+| [dsh-plugin-autoevo](https://github.com/klarkxy/dsh-plugin-autoevo) | ![★](https://img.shields.io/github/stars/klarkxy/dsh-plugin-autoevo?style=flat-square&label=%E2%98%85&color=238636&labelColor=161b22) | TypeScript | 发现、探索、审查、升级。DSH，进化永不停歇！ |
+| [ai-gallery](https://github.com/klarkxy/ai-gallery) | ![★](https://img.shields.io/github/stars/klarkxy/ai-gallery?style=flat-square&label=%E2%98%85&color=238636&labelColor=161b22) | JavaScript | Agent skill：从 AI 参考图库取姿势、深度、服装和人脸参考图 |
 
-<sub>★ 是 2026-12-04 的快照。其余仓库见 [仓库列表](https://github.com/klarkxy?tab=repositories)。</sub>
+<sub>Star 徽章由 shields.io 实时提供；其余仓库见 [仓库列表](https://github.com/klarkxy?tab=repositories)。</sub>
 
 ## `$ cat stack.txt`
 
@@ -48,6 +50,7 @@
 ## `$ echo $LINKS`
 
 - GitHub · [@klarkxy](https://github.com/klarkxy)
+- X · [@klarkxy](https://x.com/klarkxy)
 - 博客 · [klarkxy.github.io](https://klarkxy.github.io)
 
 想聊 Agent 工具链、DSH 插件或者游戏 MOD，直接开 issue。
