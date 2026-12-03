@@ -1,21 +1,57 @@
 <div align="center">
-
-# @klarkxy
-
-<a href="https://github.com/klarkxy">
-  <img src="https://github-readme-stats.vercel.app/api?username=klarkxy&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-</a>
-<br>
-<a href="https://git.io/streak-stats">
-  <img src="https://streak-stats.demolab.com?user=klarkxy&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</a>
-<br>
-<a href="https://github.com/anuraghazra/github-readme-stats">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=klarkxy&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</a>
-<br>
-<a href="https://github.com/ryo-ma/github-profile-trophy">
-  <img src="https://github-profile-trophy.vercel.app/?username=klarkxy&theme=tokyonight&no-frame=true&column=4" alt="GitHub Trophy" />
-</a>
-
+  <img src="assets/hero.svg" width="500" alt="终端窗口里的 klarkxy：ASCII 名字，whoami、ls、cat motto.txt 的输出" />
 </div>
+
+## `$ whoami`
+
+把 AI 代理调教成能干活的样子。主线是 **DeepSeek Harness (DSH)** 插件生态、本地 AI 订阅网关和几个桌面应用，业余做游戏 MOD、同人游戏和一些奇怪的小工具。
+
+中文为主，代码、commit 和文档里夹英文。`TypeScript` 写插件和桌面端，`Rust` 写网关，`Go` 和 `Python` 打杂。最近在写 [margo](https://github.com/klarkxy/margo)（本地 AI code reviewer）和 [minimax-vscode](https://github.com/klarkxy/minimax-vscode)（MiniMax Copilot 插件）。
+
+## `$ ls ~/projects --sort=stars`
+
+| 项目 | ★ | 语言 | 一句话 |
+| :-- | --: | :-- | :-- |
+| [open-console-gateway](https://github.com/klarkxy/open-console-gateway) · [文档](https://klarkxy.github.io/open-console-gateway/) | 100 | Rust | 本地 AI 订阅与 API 网关：统一管理多家服务商账号，为桌面应用和编程工具提供接口 |
+| [devin-zh-hans](https://github.com/klarkxy/devin-zh-hans) | 47 | Python | Devin Desktop 插件集合：简体中文界面等 |
+| [dsh-plugins](https://github.com/klarkxy/dsh-plugins) | 36 | TypeScript | DeepSeek Harness 的小型可独立安装插件 |
+| [no-stop-gpt](https://github.com/klarkxy/no-stop-gpt) | 33 | Skill | 这个 GPT 明明超强却过分慎重 |
+| [zhihu-search](https://github.com/klarkxy/zhihu-search) | 28 | Python | 知乎开放平台接口，官方 Zhihu CLI 的开源平替 |
+| [dsh-editor](https://github.com/klarkxy/dsh-editor) | 17 | TypeScript | 基于 DSH 的桌面写作应用：稿纸编辑、AI 写作辅助与可选插件 |
+| [dsh-spaces](https://github.com/klarkxy/dsh-spaces) | 16 | TypeScript | 像切 Discord 服务器一样切换 DSH 工作区 |
+| [minimax-vscode](https://github.com/klarkxy/minimax-vscode) | 15 | TypeScript | MiniMax Copilot 插件 |
+| [ds-dot](https://github.com/klarkxy/ds-dot) · [文档](https://klarkxy.github.io/ds-dot/) | 11 | TypeScript | Dorothy：常驻协调者插件，管工作区、会话、审批和提醒 |
+| [dsh-plugin-autoevo](https://github.com/klarkxy/dsh-plugin-autoevo) | 6 | TypeScript | 发现、探索、审查、升级。DSH，进化永不停歇！ |
+| [ai-gallery](https://github.com/klarkxy/ai-gallery) | 6 | JavaScript | Agent skill：从 AI 参考图库取姿势、深度、服装和人脸参考图 |
+
+<sub>★ 是 2026-12-04 的快照。其余仓库见 [仓库列表](https://github.com/klarkxy?tab=repositories)。</sub>
+
+## `$ cat stack.txt`
+
+```text
+语言    TypeScript · Rust · Go · Python · C# · Lua
+形态    VS Code 插件 · Electron / Tauri 桌面应用 · MCP · Agent Skill · CLI
+关注    Agent 编排 · 订阅与额度管理 · 本地优先
+```
+
+## `$ ls ~/games ~/mods`
+
+| 项目 | 一句话 |
+| :-- | :-- |
+| [fake-grand-order](https://github.com/klarkxy/fake-grand-order) | 非官方非商业 FGO 同人网页游戏：冬木五节、指令卡战斗、宝具、召唤与养成 |
+| [DysonSphereMod](https://github.com/klarkxy/DysonSphereMod) | 戴森球计划 MOD |
+| [ONI-Mods](https://github.com/klarkxy/ONI-Mods) | 缺氧 MOD |
+| [factorio-se-super-core-mining](https://github.com/klarkxy/factorio-se-super-core-mining) | 异星工厂 MOD：让 SE 的星核矿机也能产出少量异星矿 |
+| [nekonest](https://github.com/klarkxy/nekonest) | 猫娘乐园：在外面也能看家里的猫娘们有没有在干活（已归档） |
+| [show-me-your-novel](https://github.com/klarkxy/show-me-your-novel) | 让我康康 AI 文！（已归档） |
+
+## `$ echo $LINKS`
+
+- GitHub · [@klarkxy](https://github.com/klarkxy)
+- 博客 · [klarkxy.github.io](https://klarkxy.github.io)
+
+想聊 Agent 工具链、DSH 插件或者游戏 MOD，直接开 issue。
+
+---
+
+<div align="center"><sub>只留项目和文字，统计交给 GitHub 自己显示。</sub></div>
