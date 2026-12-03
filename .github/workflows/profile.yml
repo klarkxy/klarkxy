@@ -13,29 +13,6 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  snake:
-    name: 贡献蛇形图
-    runs-on: ubuntu-latest
-    steps:
-      - name: 生成蛇形图
-        uses: Platane/snk@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark
-      - name: 推到 output 分支
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          git init -b output
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          cp dist/github-snake.svg dist/github-snake-dark.svg .
-          git add github-snake.svg github-snake-dark.svg
-          git commit -m "chore: update contribution snake $(date -u +%F)"
-          git push --force "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output
-
   recent:
     name: 最近提交
     runs-on: ubuntu-latest

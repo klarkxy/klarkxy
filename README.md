@@ -1,7 +1,7 @@
 <!-- assets/hero.svg 由 tools/build-hero.mjs 生成：node tools/build-hero.mjs -->
 
 <div align="center">
-  <img src="assets/hero.svg" width="500" alt="终端窗口里的 klarkxy：ASCII 名字，whoami、ls、cat motto.txt 的输出" />
+  <img src="assets/hero.svg" width="540" alt="终端窗口里的 klarkxy：ASCII 名字，whoami、ls、cat motto.txt 的输出" />
 </div>
 
 ## `$ whoami`
@@ -68,16 +68,27 @@ fe99891  margo  Embed the Margo portrait as the Windows exe icon
 ```
 <!-- RECENT:END -->
 
-## `$ git log --graph --all`
+## `$ neofetch`
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/klarkxy/klarkxy/output/github-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/klarkxy/klarkxy/output/github-snake.svg">
-    <img alt="过去一年的贡献蛇形图" src="https://raw.githubusercontent.com/klarkxy/klarkxy/output/github-snake.svg">
-  </picture>
+  <a href="https://github.com/klarkxy?tab=followers"><img src="https://img.shields.io/github/followers/klarkxy?style=flat-square&label=followers&color=238636&labelColor=161b22" alt="GitHub 关注者"></a>
+  <a href="https://www.npmjs.com/~klarkxy"><img src="https://img.shields.io/badge/npm-%40klarkxy-238636?style=flat-square&labelColor=161b22&logo=npm&logoColor=white" alt="npm 主页"></a>
+  <img src="https://komarev.com/ghpvc/?username=klarkxy&style=flat-square&color=238636&label=views" alt="主页访问量">
+</div>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/klarkxy/dsh-plugins/docs/demo-assets/downloads-all.svg" width="720" alt="全部 DSH 插件的 npm 每日下载量">
+</div>
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=klarkxy&theme=github_dark" width="340" alt="按小时统计的提交时段">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=klarkxy&theme=github_dark" width="340" alt="按仓库数量统计的语言分布">
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=klarkxy&hide_border=true&background=0D1117&stroke=30363D&ring=3FB950&fire=3FB950&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=7EE787&sideLabels=7D8590&dates=7D8590" width="495" alt="总贡献、当前连续与最长连续">
 </div>
 
 ---
 
-<div align="center"><sub>Star 徽章来自 shields.io；蛇形图和最近提交由本仓库的 Actions 每天生成。</sub></div>
+<div align="center"><sub>Star 徽章来自 shields.io；最近提交由本仓库的 Actions 每天更新；统计卡片来自社区开源服务。</sub></div>
