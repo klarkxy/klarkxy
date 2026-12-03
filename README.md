@@ -55,6 +55,29 @@
 
 想聊 Agent 工具链、DSH 插件或者游戏 MOD，直接开 issue。
 
+## `$ git log --oneline -5`
+
+<!-- RECENT:START -->
+<!-- 下面这段由 .github/workflows/profile.yml 每天自动更新，手动改会被覆盖 -->
+```text
+e2634f0  margo  Hide console windows of git and gh child processes on Windo…
+6819fe3  margo  Mark finding severity with five colored lights and link the…
+52ab441  margo  Redesign margo-tray with Neo-Brutalist UI, 5-page dashboard…
+98c8790  margo  Format reviews like DS-Bot independent reviews and sync PR…
+fe99891  margo  Embed the Margo portrait as the Windows exe icon
+```
+<!-- RECENT:END -->
+
+## `$ git log --graph --all`
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/klarkxy/klarkxy/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/klarkxy/klarkxy/output/github-snake.svg">
+    <img alt="过去一年的贡献蛇形图" src="https://raw.githubusercontent.com/klarkxy/klarkxy/output/github-snake.svg">
+  </picture>
+</div>
+
 ---
 
-<div align="center"><sub>只留项目和文字，统计交给 GitHub 自己显示。</sub></div>
+<div align="center"><sub>Star 徽章来自 shields.io；蛇形图和最近提交由本仓库的 Actions 每天生成。</sub></div>
