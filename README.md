@@ -60,11 +60,11 @@
 <!-- RECENT:START -->
 <!-- 下面这段由 .github/workflows/profile.yml 每天自动更新，手动改会被覆盖 -->
 ```text
-e2634f0  margo  Hide console windows of git and gh child processes on Windo…
-6819fe3  margo  Mark finding severity with five colored lights and link the…
-52ab441  margo  Redesign margo-tray with Neo-Brutalist UI, 5-page dashboard…
-98c8790  margo  Format reviews like DS-Bot independent reviews and sync PR…
-fe99891  margo  Embed the Margo portrait as the Windows exe icon
+7943759  minimax-vscode  🔖 chore(release): 2.8.0
+b78ac6b  minimax-vscode  🔧 chore(packaging): tmp-* 目录内容一并排除，白名单收窄到确切文件
+e98dae3  minimax-vscode  🐛 fix(dashboard): 0 值不再伪装成 5 小时窗口，错误横幅不被闲时重绘覆盖
+8dba709  minimax-vscode  🔧 chore(packaging): tmp-* 规则改为 **/tmp-* 并收窄 skills 白名单
+478bb5e  minimax-vscode  🐛 fix(dashboard): 状态栏摘要不把零值倒计时拼成「重置 —」
 ```
 <!-- RECENT:END -->
 
