@@ -60,11 +60,11 @@
 <!-- RECENT:START -->
 <!-- 下面这段由 .github/workflows/profile.yml 每天自动更新，手动改会被覆盖 -->
 ```text
-5e48660  klarkxy         Redesign profile README as a terminal (#1)
-7943759  minimax-vscode  🔖 chore(release): 2.8.0
-b78ac6b  minimax-vscode  🔧 chore(packaging): tmp-* 目录内容一并排除，白名单收窄到确切文件
-e98dae3  minimax-vscode  🐛 fix(dashboard): 0 值不再伪装成 5 小时窗口，错误横幅不被闲时重绘覆盖
-8dba709  minimax-vscode  🔧 chore(packaging): tmp-* 规则改为 **/tmp-* 并收窄 skills 白名单
+cd91002  dsh-spaces  fix(spaces): 修复隐藏容器内工作台首帧握手死锁与 Supervisor 启动阻塞 (#33)
+8d05361  margo       feat(tools,review): widen read-only tools and let planner s…
+be0f0d2  margo       Add a dedicated GitHub identity and owner-wide repository d…
+6e19ef7  margo       Run direction reviewers in parallel; pick protocol from mag…
+8e2dd9b  klarkxy     chore: bump checkout and setup-node to v7
 ```
 <!-- RECENT:END -->
 
