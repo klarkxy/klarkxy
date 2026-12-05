@@ -13,6 +13,8 @@
   <a href="https://klarkxy.github.io"><img src="https://img.shields.io/badge/Blog-klarkxy.github.io-0969da?style=flat-square&labelColor=f0f2f8&logo=rss&logoColor=24292f" alt="Blog" /></a>
 </p>
 
+### Fei-Craft · 联合维护
+
 <p align="center">
   <a href="https://github.com/Fei-Craft/DS-Bot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/ds-bot-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/cards/ds-bot-light.svg" /><img src="assets/cards/ds-bot-light.svg" width="49%" alt="Fei-Craft/DS-Bot" /></picture></a>
   <a href="https://github.com/Fei-Craft/real-api-pricing"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/real-api-pricing-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/cards/real-api-pricing-light.svg" /><img src="assets/cards/real-api-pricing-light.svg" width="49%" alt="Fei-Craft/real-api-pricing" /></picture></a>
@@ -20,29 +22,41 @@
 
 <p align="center">
   <a href="https://github.com/Fei-Craft/Agent-Bridge"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/agent-bridge-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/cards/agent-bridge-light.svg" /><img src="assets/cards/agent-bridge-light.svg" width="49%" alt="Fei-Craft/Agent-Bridge" /></picture></a>
-  <a href="https://github.com/klarkxy/dsh-plugins"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/dsh-plugins-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/cards/dsh-plugins-light.svg" /><img src="assets/cards/dsh-plugins-light.svg" width="49%" alt="klarkxy/dsh-plugins" /></picture></a>
 </p>
+
+### DeepSeek Harness (DSH) 生态
 
 <p align="center">
+  <a href="https://github.com/klarkxy/dsh-plugins"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/dsh-plugins-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/cards/dsh-plugins-light.svg" /><img src="assets/cards/dsh-plugins-light.svg" width="49%" alt="klarkxy/dsh-plugins" /></picture></a>
   <a href="https://github.com/klarkxy/ds-dot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/ds-dot-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/cards/ds-dot-light.svg" /><img src="assets/cards/ds-dot-light.svg" width="49%" alt="klarkxy/ds-dot" /></picture></a>
-  <a href="https://github.com/klarkxy/margo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/margo-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/cards/margo-light.svg" /><img src="assets/cards/margo-light.svg" width="49%" alt="klarkxy/margo" /></picture></a>
 </p>
 
-### Active Projects
+| 项目 | Star | 简介 |
+| :-- | --: | :-- |
+| [dsh-editor](https://github.com/klarkxy/dsh-editor) | ![★](https://img.shields.io/github/stars/klarkxy/dsh-editor?style=flat-square&label=%E2%98%85&color=7c6ae6&labelColor=f0f2f8) | 桌面写作应用：稿纸编辑与 AI 写作辅助 |
+| [dsh-spaces](https://github.com/klarkxy/dsh-spaces) | ![★](https://img.shields.io/github/stars/klarkxy/dsh-spaces?style=flat-square&label=%E2%98%85&color=7c6ae6&labelColor=f0f2f8) | 像切 Discord 服务器一样切换多工作区 |
+| [dsh-plugin-autoevo](https://github.com/klarkxy/dsh-plugin-autoevo) | ![★](https://img.shields.io/github/stars/klarkxy/dsh-plugin-autoevo?style=flat-square&label=%E2%98%85&color=7c6ae6&labelColor=f0f2f8) | 自动探索、审查与进化插件 |
+| [ALLMIND](https://github.com/klarkxy/ALLMIND) | ![★](https://img.shields.io/github/stars/klarkxy/ALLMIND?style=flat-square&label=%E2%98%85&color=7c6ae6&labelColor=f0f2f8) | 本地 Issue 与交付工作台 |
 
-| 项目 | Star | 语言 | 简介 |
-| :-- | --: | :-- | :-- |
-| [devin-zh-hans](https://github.com/klarkxy/devin-zh-hans) | ![★](https://img.shields.io/github/stars/klarkxy/devin-zh-hans?style=flat-square&label=%E2%98%85&color=7c6ae6&labelColor=f0f2f8) | Python | Devin Desktop 简体中文界面与扩展插件集合 |
-| [no-stop-gpt](https://github.com/klarkxy/no-stop-gpt) | ![★](https://img.shields.io/github/stars/klarkxy/no-stop-gpt?style=flat-square&label=%E2%98%85&color=7c6ae6&labelColor=f0f2f8) | Skill | 这个 GPT 明明超强却过分慎重 |
-| [zhihu-search](https://github.com/klarkxy/zhihu-search) | ![★](https://img.shields.io/github/stars/klarkxy/zhihu-search?style=flat-square&label=%E2%98%85&color=7c6ae6&labelColor=f0f2f8) | Python | 知乎开放平台 CLI / MCP 客户端，官方工具开源平替 |
-| [dsh-editor](https://github.com/klarkxy/dsh-editor) | ![★](https://img.shields.io/github/stars/klarkxy/dsh-editor?style=flat-square&label=%E2%98%85&color=7c6ae6&labelColor=f0f2f8) | TypeScript | 基于 DSH 的桌面写作应用：稿纸编辑与 AI 写作辅助 |
-| [dsh-spaces](https://github.com/klarkxy/dsh-spaces) | ![★](https://img.shields.io/github/stars/klarkxy/dsh-spaces?style=flat-square&label=%E2%98%85&color=7c6ae6&labelColor=f0f2f8) | TypeScript | 像切 Discord 服务器一样切换 DSH 多工作区 |
-| [minimax-vscode](https://github.com/klarkxy/minimax-vscode) | ![★](https://img.shields.io/github/stars/klarkxy/minimax-vscode?style=flat-square&label=%E2%98%85&color=7c6ae6&labelColor=f0f2f8) | TypeScript | MiniMax Copilot VS Code 插件 |
-| [dsh-plugin-autoevo](https://github.com/klarkxy/dsh-plugin-autoevo) | ![★](https://img.shields.io/github/stars/klarkxy/dsh-plugin-autoevo?style=flat-square&label=%E2%98%85&color=7c6ae6&labelColor=f0f2f8) | TypeScript | DSH 自动探索、审查与进化插件 |
-| [ai-gallery](https://github.com/klarkxy/ai-gallery) | ![★](https://img.shields.io/github/stars/klarkxy/ai-gallery?style=flat-square&label=%E2%98%85&color=7c6ae6&labelColor=f0f2f8) | JavaScript | Agent Skill：从公开图库检索姿势、深度、服装与人脸参考图 |
-| [devin-model-picker](https://github.com/klarkxy/devin-model-picker) | ![★](https://img.shields.io/github/stars/klarkxy/devin-model-picker?style=flat-square&label=%E2%98%85&color=7c6ae6&labelColor=f0f2f8) | JavaScript | Devin Desktop 模型选择增强插件 |
-| [astra-gemini](https://github.com/klarkxy/astra-gemini) | ![★](https://img.shields.io/github/stars/klarkxy/astra-gemini?style=flat-square&label=%E2%98%85&color=7c6ae6&labelColor=f0f2f8) | HTML / JS | 星空双子座：轻量微内核 MCP 桥接与本地验证网络 |
-| [ALLMIND](https://github.com/klarkxy/ALLMIND) | ![★](https://img.shields.io/github/stars/klarkxy/ALLMIND?style=flat-square&label=%E2%98%85&color=7c6ae6&labelColor=f0f2f8) | TypeScript | 基于 DSH 的本地 Issue 与交付工作台 |
+### AI 工具与 Skills
+
+| 项目 | Star | 简介 |
+| :-- | --: | :-- |
+| [margo](https://github.com/klarkxy/margo) | ![★](https://img.shields.io/github/stars/klarkxy/margo?style=flat-square&label=%E2%98%85&color=0097b2&labelColor=f0f2f8) | 本地 AI Code Reviewer，多视角并发审查 |
+| [no-stop-gpt](https://github.com/klarkxy/no-stop-gpt) | ![★](https://img.shields.io/github/stars/klarkxy/no-stop-gpt?style=flat-square&label=%E2%98%85&color=7c6ae6&labelColor=f0f2f8) | 这个 GPT 明明超强却过分慎重（Agent Skill） |
+| [zhihu-search](https://github.com/klarkxy/zhihu-search) | ![★](https://img.shields.io/github/stars/klarkxy/zhihu-search?style=flat-square&label=%E2%98%85&color=7c6ae6&labelColor=f0f2f8) | 知乎开放平台 CLI / MCP 客户端 |
+| [ai-gallery](https://github.com/klarkxy/ai-gallery) | ![★](https://img.shields.io/github/stars/klarkxy/ai-gallery?style=flat-square&label=%E2%98%85&color=7c6ae6&labelColor=f0f2f8) | 从公开图库检索姿势、深度、服装与人脸参考图 |
+| [astra-gemini](https://github.com/klarkxy/astra-gemini) | ![★](https://img.shields.io/github/stars/klarkxy/astra-gemini?style=flat-square&label=%E2%98%85&color=7c6ae6&labelColor=f0f2f8) | 星空双子座：轻量微内核 MCP 桥接网络 |
+
+### IDE 与桌面插件
+
+| 项目 | Star | 简介 |
+| :-- | --: | :-- |
+| [devin-zh-hans](https://github.com/klarkxy/devin-zh-hans) | ![★](https://img.shields.io/github/stars/klarkxy/devin-zh-hans?style=flat-square&label=%E2%98%85&color=7c6ae6&labelColor=f0f2f8) | Devin Desktop 简体中文界面与扩展插件 |
+| [minimax-vscode](https://github.com/klarkxy/minimax-vscode) | ![★](https://img.shields.io/github/stars/klarkxy/minimax-vscode?style=flat-square&label=%E2%98%85&color=7c6ae6&labelColor=f0f2f8) | MiniMax Copilot VS Code 插件 |
+| [devin-model-picker](https://github.com/klarkxy/devin-model-picker) | ![★](https://img.shields.io/github/stars/klarkxy/devin-model-picker?style=flat-square&label=%E2%98%85&color=7c6ae6&labelColor=f0f2f8) | Devin Desktop 模型选择增强插件 |
+
+### Recent Commits
 
 <!-- RECENT:START -->
 <!-- 下面这段由 .github/workflows/profile.yml 每天自动更新，手动改会被覆盖 -->
