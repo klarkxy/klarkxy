@@ -1,7 +1,8 @@
-// 抓取本人在公开仓库里的最近提交，写进 README.md 的两个标记之间。
+// 抓取本人在公开仓库里的最近提交，写进 README.md 的两个标记之间，并顺带刷新 Hero 与 Bento 卡片星标。
 // 由 .github/workflows/profile.yml 每天跑一次；本地想试：
 //   GITHUB_TOKEN=$(gh auth token) node .github/scripts/recent-commits.mjs
 import { readFileSync, writeFileSync } from 'node:fs';
+import { refreshCards } from './refresh-cards.mjs';
 
 const OWNER = process.env.GITHUB_REPOSITORY_OWNER || 'klarkxy';
 const TOKEN = process.env.GITHUB_TOKEN;
@@ -78,5 +79,8 @@ if (next !== readme) {
   writeFileSync(FILE, next);
   console.log('已更新 ' + commits.length + ' 条提交');
 } else {
-  console.log('内容没有变化');
+  console.log('最近提交没有变化');
 }
+
+// 联动刷新 Hero KPI 与 6 张 Bento 卡片星标
+await refreshCards({ owner: OWNER, token: TOKEN });
