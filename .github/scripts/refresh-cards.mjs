@@ -1,18 +1,19 @@
-// 抓取精选项目与账号的实时星标/活跃仓数，更新 assets/cards/*.svg 与 assets/hero.svg。
+// 抓取精选项目与账号的实时星标/活跃仓数，同步更新深浅双主题的 Hero 与 Bento 卡片 SVG。
 // 由 .github/scripts/recent-commits.mjs 在每日 profile.yml 工作流中联动执行；也可单独运行：
 //   GITHUB_TOKEN=$(gh auth token) node .github/scripts/refresh-cards.mjs
 import { readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
 const CARDS = [
-  { repo: 'Fei-Craft/DS-Bot', file: 'assets/cards/ds-bot.svg', coMaintained: true },
-  { repo: 'Fei-Craft/real-api-pricing', file: 'assets/cards/real-api-pricing.svg', coMaintained: true },
-  { repo: 'Fei-Craft/Agent-Bridge', file: 'assets/cards/agent-bridge.svg', coMaintained: true },
-  { repo: 'klarkxy/dsh-plugins', file: 'assets/cards/dsh-plugins.svg' },
-  { repo: 'klarkxy/ds-dot', file: 'assets/cards/ds-dot.svg' },
-  { repo: 'klarkxy/margo', file: 'assets/cards/margo.svg', allowNewLabel: true },
+  { repo: 'Fei-Craft/DS-Bot', files: ['assets/cards/ds-bot-light.svg', 'assets/cards/ds-bot-dark.svg'], coMaintained: true },
+  { repo: 'Fei-Craft/real-api-pricing', files: ['assets/cards/real-api-pricing-light.svg', 'assets/cards/real-api-pricing-dark.svg'], coMaintained: true },
+  { repo: 'Fei-Craft/Agent-Bridge', files: ['assets/cards/agent-bridge-light.svg', 'assets/cards/agent-bridge-dark.svg'], coMaintained: true },
+  { repo: 'klarkxy/dsh-plugins', files: ['assets/cards/dsh-plugins-light.svg', 'assets/cards/dsh-plugins-dark.svg'] },
+  { repo: 'klarkxy/ds-dot', files: ['assets/cards/ds-dot-light.svg', 'assets/cards/ds-dot-dark.svg'] },
+  { repo: 'klarkxy/margo', files: ['assets/cards/margo-light.svg', 'assets/cards/margo-dark.svg'], allowNewLabel: true },
 ];
 
+const HERO_FILES = ['assets/hero-light.svg', 'assets/hero-dark.svg'];
 const IGNORED_REPOS = new Set(['klarkxy', 'klarkxy.github.io', 'dot-test']);
 
 function formatStars(n, allowNewLabel = false) {
@@ -54,44 +55,46 @@ export async function refreshCards({
     const data = await api('/repos/' + card.repo);
     const stars = Number(data.stargazers_count || 0);
     if (card.coMaintained) coMaintainedStars += stars;
+    const formatted = formatStars(stars, card.allowNewLabel);
 
-    const prev = readFileSync(card.file, 'utf8');
-    const next = replaceOnce(
-      prev,
-      /(>★ )[^<]*(<\/text>)/,
-      `$1${formatStars(stars, card.allowNewLabel)}$2`,
-      card.file
-    );
-    if (next !== prev) {
-      writeFileSync(card.file, next);
-      changedCount++;
+    for (const file of card.files) {
+      const prev = readFileSync(file, 'utf8');
+      const next = replaceOnce(
+        prev,
+        /(id="card-stars"[^>]*>★ )[^<]*(<\/text>)/,
+        `$1${formatted}$2`,
+        file
+      );
+      if (next !== prev) {
+        writeFileSync(file, next);
+        changedCount++;
+      }
     }
   }
 
-  // 统计本人公开、非 fork、非归档的实际活跃项目数
   const repos = await api('/users/' + owner + '/repos?per_page=100&type=owner');
   const activeCount = repos.filter(
     (r) => !r.private && !r.fork && !r.archived && !IGNORED_REPOS.has(r.name.toLowerCase())
   ).length;
 
-  const heroPath = 'assets/hero.svg';
-  const prevHero = readFileSync(heroPath, 'utf8');
-  let nextHero = replaceOnce(
-    prevHero,
-    /(fill="#e06c9f"[^>]*>★ )[^<]*(<\/text>)/,
-    `$1${formatTotalStars(coMaintainedStars)}$2`,
-    'hero.svg co-maintained stars'
-  );
-  nextHero = replaceOnce(
-    nextHero,
-    /(fill="#3fb950"[^>]*>)\d+( Active<\/text>)/,
-    `$1${activeCount}$2`,
-    'hero.svg active repos'
-  );
-
-  if (nextHero !== prevHero) {
-    writeFileSync(heroPath, nextHero);
-    changedCount++;
+  for (const heroPath of HERO_FILES) {
+    const prevHero = readFileSync(heroPath, 'utf8');
+    let nextHero = replaceOnce(
+      prevHero,
+      /(id="kpi-stars"[^>]*>★ )[^<]*(<\/text>)/,
+      `$1${formatTotalStars(coMaintainedStars)}$2`,
+      heroPath + ' kpi-stars'
+    );
+    nextHero = replaceOnce(
+      nextHero,
+      /(id="kpi-active"[^>]*>)\d+( Active<\/text>)/,
+      `$1${activeCount}$2`,
+      heroPath + ' kpi-active'
+    );
+    if (nextHero !== prevHero) {
+      writeFileSync(heroPath, nextHero);
+      changedCount++;
+    }
   }
 
   console.log(`卡片刷新完成：更新 ${changedCount} 个 SVG（Fei-Craft 总星标 ${coMaintainedStars}，活跃个人仓 ${activeCount}）`);
