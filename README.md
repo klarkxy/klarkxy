@@ -1,15 +1,13 @@
 <div align="center">
-  <img src="assets/hero.svg" width="100%" alt="klarkxy 主页头图：Bento 仪表盘与 OC 肖像" />
+  <img src="assets/hero.svg" width="100%" alt="klarkxy" />
 </div>
 
 <p align="center">
-  <a href="https://github.com/klarkxy?tab=followers"><img src="https://img.shields.io/github/followers/klarkxy?style=flat-square&label=Followers&color=e06c9f&labelColor=161b22" alt="GitHub Followers" /></a>
-  <a href="https://www.npmjs.com/~klarkxy"><img src="https://img.shields.io/badge/npm-%40klarkxy-3fb950?style=flat-square&labelColor=161b22&logo=npm&logoColor=white" alt="npm @klarkxy" /></a>
-  <a href="https://x.com/klarkxy"><img src="https://img.shields.io/badge/X-%40klarkxy-b8b2f8?style=flat-square&labelColor=161b22&logo=x&logoColor=white" alt="X @klarkxy" /></a>
+  <a href="https://github.com/klarkxy?tab=followers"><img src="https://img.shields.io/github/followers/klarkxy?style=flat-square&label=Followers&color=e06c9f&labelColor=161b22" alt="Followers" /></a>
+  <a href="https://www.npmjs.com/~klarkxy"><img src="https://img.shields.io/badge/npm-%40klarkxy-3fb950?style=flat-square&labelColor=161b22&logo=npm&logoColor=white" alt="npm" /></a>
+  <a href="https://x.com/klarkxy"><img src="https://img.shields.io/badge/X-%40klarkxy-b8b2f8?style=flat-square&labelColor=161b22&logo=x&logoColor=white" alt="X" /></a>
   <a href="https://klarkxy.github.io"><img src="https://img.shields.io/badge/Blog-klarkxy.github.io-79c0ff?style=flat-square&labelColor=161b22&logo=rss&logoColor=white" alt="Blog" /></a>
 </p>
-
-## Featured Work
 
 <p align="center">
   <a href="https://github.com/Fei-Craft/DS-Bot"><img src="assets/cards/ds-bot.svg" width="49%" alt="Fei-Craft/DS-Bot" /></a>
@@ -27,23 +25,21 @@
 </p>
 
 <details>
-<summary><b>More Active Projects (8)</b> — devin-zh-hans · no-stop-gpt · zhihu-search · dsh-editor · dsh-spaces · minimax-vscode · autoevo · ai-gallery</summary>
+<summary><b>More Projects (8)</b></summary>
 <br />
 
-| 项目 | Star | 语言 | 一句话 |
+| 项目 | Star | 语言 | 说明 |
 | :-- | --: | :-- | :-- |
-| [devin-zh-hans](https://github.com/klarkxy/devin-zh-hans) | ![★](https://img.shields.io/github/stars/klarkxy/devin-zh-hans?style=flat-square&label=%E2%98%85&color=b8b2f8&labelColor=161b22) | Python | Devin Desktop 插件集合：简体中文界面等 |
+| [devin-zh-hans](https://github.com/klarkxy/devin-zh-hans) | ![★](https://img.shields.io/github/stars/klarkxy/devin-zh-hans?style=flat-square&label=%E2%98%85&color=b8b2f8&labelColor=161b22) | Python | Devin Desktop 简体中文插件 |
 | [no-stop-gpt](https://github.com/klarkxy/no-stop-gpt) | ![★](https://img.shields.io/github/stars/klarkxy/no-stop-gpt?style=flat-square&label=%E2%98%85&color=b8b2f8&labelColor=161b22) | Skill | 这个 GPT 明明超强却过分慎重 |
-| [zhihu-search](https://github.com/klarkxy/zhihu-search) | ![★](https://img.shields.io/github/stars/klarkxy/zhihu-search?style=flat-square&label=%E2%98%85&color=b8b2f8&labelColor=161b22) | Python | 知乎开放平台接口，官方 Zhihu CLI 的开源平替 |
-| [dsh-editor](https://github.com/klarkxy/dsh-editor) | ![★](https://img.shields.io/github/stars/klarkxy/dsh-editor?style=flat-square&label=%E2%98%85&color=b8b2f8&labelColor=161b22) | TypeScript | 基于 DSH 的桌面写作应用：稿纸编辑、AI 写作辅助与可选插件 |
-| [dsh-spaces](https://github.com/klarkxy/dsh-spaces) | ![★](https://img.shields.io/github/stars/klarkxy/dsh-spaces?style=flat-square&label=%E2%98%85&color=b8b2f8&labelColor=161b22) | TypeScript | 像切 Discord 服务器一样切换 DSH 工作区 |
+| [zhihu-search](https://github.com/klarkxy/zhihu-search) | ![★](https://img.shields.io/github/stars/klarkxy/zhihu-search?style=flat-square&label=%E2%98%85&color=b8b2f8&labelColor=161b22) | Python | 知乎开放平台 CLI / MCP 客户端 |
+| [dsh-editor](https://github.com/klarkxy/dsh-editor) | ![★](https://img.shields.io/github/stars/klarkxy/dsh-editor?style=flat-square&label=%E2%98%85&color=b8b2f8&labelColor=161b22) | TypeScript | 基于 DSH 的桌面写作应用 |
+| [dsh-spaces](https://github.com/klarkxy/dsh-spaces) | ![★](https://img.shields.io/github/stars/klarkxy/dsh-spaces?style=flat-square&label=%E2%98%85&color=b8b2f8&labelColor=161b22) | TypeScript | DSH 多工作区快速切换 |
 | [minimax-vscode](https://github.com/klarkxy/minimax-vscode) | ![★](https://img.shields.io/github/stars/klarkxy/minimax-vscode?style=flat-square&label=%E2%98%85&color=b8b2f8&labelColor=161b22) | TypeScript | MiniMax Copilot 插件 |
-| [dsh-plugin-autoevo](https://github.com/klarkxy/dsh-plugin-autoevo) | ![★](https://img.shields.io/github/stars/klarkxy/dsh-plugin-autoevo?style=flat-square&label=%E2%98%85&color=b8b2f8&labelColor=161b22) | TypeScript | 发现、探索、审查、升级。DSH，进化永不停歇！ |
-| [ai-gallery](https://github.com/klarkxy/ai-gallery) | ![★](https://img.shields.io/github/stars/klarkxy/ai-gallery?style=flat-square&label=%E2%98%85&color=b8b2f8&labelColor=161b22) | JavaScript | Agent skill：从 AI 参考图库取姿势、深度、服装和人脸参考图 |
+| [dsh-plugin-autoevo](https://github.com/klarkxy/dsh-plugin-autoevo) | ![★](https://img.shields.io/github/stars/klarkxy/dsh-plugin-autoevo?style=flat-square&label=%E2%98%85&color=b8b2f8&labelColor=161b22) | TypeScript | DSH 自动探索与进化插件 |
+| [ai-gallery](https://github.com/klarkxy/ai-gallery) | ![★](https://img.shields.io/github/stars/klarkxy/ai-gallery?style=flat-square&label=%E2%98%85&color=b8b2f8&labelColor=161b22) | JavaScript | AI 参考图检索 Skill |
 
 </details>
-
-## Live Activity
 
 <!-- RECENT:START -->
 <!-- 下面这段由 .github/workflows/profile.yml 每天自动更新，手动改会被覆盖 -->
@@ -57,9 +53,5 @@ be0f0d2  margo       Add a dedicated GitHub identity and owner-wide repository d
 <!-- RECENT:END -->
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/klarkxy/dsh-plugins/docs/demo-assets/downloads-all.svg" width="100%" alt="全部 DSH 插件的 npm 每日下载量" />
-</div>
-
-<div align="center">
-  <sub>想聊 Agent 工具链、DSH 插件或多 Agent 协作，直接开 issue · Hero 与 Bento 卡片托管于本仓库 · 最近提交由 GitHub Actions 每日刷新</sub>
+  <img src="https://raw.githubusercontent.com/klarkxy/dsh-plugins/docs/demo-assets/downloads-all.svg" width="100%" alt="dsh-plugins npm daily downloads" />
 </div>
