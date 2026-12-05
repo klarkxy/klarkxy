@@ -24,22 +24,21 @@
   <a href="https://github.com/klarkxy/margo"><img src="assets/cards/margo.svg" width="49%" alt="klarkxy/margo" /></a>
 </p>
 
-<details>
-<summary><b>More Projects (8)</b></summary>
-<br />
+### Active Projects
 
-| 项目 | Star | 语言 | 说明 |
+| 项目 | Star | 语言 | 简介 |
 | :-- | --: | :-- | :-- |
-| [devin-zh-hans](https://github.com/klarkxy/devin-zh-hans) | ![★](https://img.shields.io/github/stars/klarkxy/devin-zh-hans?style=flat-square&label=%E2%98%85&color=b8b2f8&labelColor=161b22) | Python | Devin Desktop 简体中文插件 |
+| [devin-zh-hans](https://github.com/klarkxy/devin-zh-hans) | ![★](https://img.shields.io/github/stars/klarkxy/devin-zh-hans?style=flat-square&label=%E2%98%85&color=b8b2f8&labelColor=161b22) | Python | Devin Desktop 简体中文界面与扩展插件集合 |
 | [no-stop-gpt](https://github.com/klarkxy/no-stop-gpt) | ![★](https://img.shields.io/github/stars/klarkxy/no-stop-gpt?style=flat-square&label=%E2%98%85&color=b8b2f8&labelColor=161b22) | Skill | 这个 GPT 明明超强却过分慎重 |
-| [zhihu-search](https://github.com/klarkxy/zhihu-search) | ![★](https://img.shields.io/github/stars/klarkxy/zhihu-search?style=flat-square&label=%E2%98%85&color=b8b2f8&labelColor=161b22) | Python | 知乎开放平台 CLI / MCP 客户端 |
-| [dsh-editor](https://github.com/klarkxy/dsh-editor) | ![★](https://img.shields.io/github/stars/klarkxy/dsh-editor?style=flat-square&label=%E2%98%85&color=b8b2f8&labelColor=161b22) | TypeScript | 基于 DSH 的桌面写作应用 |
-| [dsh-spaces](https://github.com/klarkxy/dsh-spaces) | ![★](https://img.shields.io/github/stars/klarkxy/dsh-spaces?style=flat-square&label=%E2%98%85&color=b8b2f8&labelColor=161b22) | TypeScript | DSH 多工作区快速切换 |
-| [minimax-vscode](https://github.com/klarkxy/minimax-vscode) | ![★](https://img.shields.io/github/stars/klarkxy/minimax-vscode?style=flat-square&label=%E2%98%85&color=b8b2f8&labelColor=161b22) | TypeScript | MiniMax Copilot 插件 |
-| [dsh-plugin-autoevo](https://github.com/klarkxy/dsh-plugin-autoevo) | ![★](https://img.shields.io/github/stars/klarkxy/dsh-plugin-autoevo?style=flat-square&label=%E2%98%85&color=b8b2f8&labelColor=161b22) | TypeScript | DSH 自动探索与进化插件 |
-| [ai-gallery](https://github.com/klarkxy/ai-gallery) | ![★](https://img.shields.io/github/stars/klarkxy/ai-gallery?style=flat-square&label=%E2%98%85&color=b8b2f8&labelColor=161b22) | JavaScript | AI 参考图检索 Skill |
-
-</details>
+| [zhihu-search](https://github.com/klarkxy/zhihu-search) | ![★](https://img.shields.io/github/stars/klarkxy/zhihu-search?style=flat-square&label=%E2%98%85&color=b8b2f8&labelColor=161b22) | Python | 知乎开放平台 CLI / MCP 客户端，官方工具开源平替 |
+| [dsh-editor](https://github.com/klarkxy/dsh-editor) | ![★](https://img.shields.io/github/stars/klarkxy/dsh-editor?style=flat-square&label=%E2%98%85&color=b8b2f8&labelColor=161b22) | TypeScript | 基于 DSH 的桌面写作应用：稿纸编辑与 AI 写作辅助 |
+| [dsh-spaces](https://github.com/klarkxy/dsh-spaces) | ![★](https://img.shields.io/github/stars/klarkxy/dsh-spaces?style=flat-square&label=%E2%98%85&color=b8b2f8&labelColor=161b22) | TypeScript | 像切 Discord 服务器一样切换 DSH 多工作区 |
+| [minimax-vscode](https://github.com/klarkxy/minimax-vscode) | ![★](https://img.shields.io/github/stars/klarkxy/minimax-vscode?style=flat-square&label=%E2%98%85&color=b8b2f8&labelColor=161b22) | TypeScript | MiniMax Copilot VS Code 插件 |
+| [dsh-plugin-autoevo](https://github.com/klarkxy/dsh-plugin-autoevo) | ![★](https://img.shields.io/github/stars/klarkxy/dsh-plugin-autoevo?style=flat-square&label=%E2%98%85&color=b8b2f8&labelColor=161b22) | TypeScript | DSH 自动探索、审查与进化插件 |
+| [ai-gallery](https://github.com/klarkxy/ai-gallery) | ![★](https://img.shields.io/github/stars/klarkxy/ai-gallery?style=flat-square&label=%E2%98%85&color=b8b2f8&labelColor=161b22) | JavaScript | Agent Skill：从公开图库检索姿势、深度、服装与人脸参考图 |
+| [devin-model-picker](https://github.com/klarkxy/devin-model-picker) | ![★](https://img.shields.io/github/stars/klarkxy/devin-model-picker?style=flat-square&label=%E2%98%85&color=b8b2f8&labelColor=161b22) | JavaScript | Devin Desktop 模型选择增强插件 |
+| [astra-gemini](https://github.com/klarkxy/astra-gemini) | ![★](https://img.shields.io/github/stars/klarkxy/astra-gemini?style=flat-square&label=%E2%98%85&color=b8b2f8&labelColor=161b22) | HTML / JS | 星空双子座：轻量微内核 MCP 桥接与本地验证网络 |
+| [ALLMIND](https://github.com/klarkxy/ALLMIND) | ![★](https://img.shields.io/github/stars/klarkxy/ALLMIND?style=flat-square&label=%E2%98%85&color=b8b2f8&labelColor=161b22) | TypeScript | 基于 DSH 的本地 Issue 与交付工作台 |
 
 <!-- RECENT:START -->
 <!-- 下面这段由 .github/workflows/profile.yml 每天自动更新，手动改会被覆盖 -->

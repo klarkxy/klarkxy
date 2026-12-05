@@ -13,6 +13,8 @@ const CARDS = [
   { repo: 'klarkxy/margo', file: 'assets/cards/margo.svg', allowNewLabel: true },
 ];
 
+const IGNORED_REPOS = new Set(['klarkxy', 'klarkxy.github.io', 'dot-test']);
+
 function formatStars(n, allowNewLabel = false) {
   if (allowNewLabel && n === 0) return 'New';
   if (n >= 1000) return (n / 1000).toFixed(1).replace(/\.0$/, '') + 'k';
@@ -66,10 +68,10 @@ export async function refreshCards({
     }
   }
 
-  // 统计本人公开、非 fork、非归档且非个人主页同名仓的活跃仓库数
+  // 统计本人公开、非 fork、非归档的实际活跃项目数
   const repos = await api('/users/' + owner + '/repos?per_page=100&type=owner');
   const activeCount = repos.filter(
-    (r) => !r.private && !r.fork && !r.archived && r.name.toLowerCase() !== owner.toLowerCase()
+    (r) => !r.private && !r.fork && !r.archived && !IGNORED_REPOS.has(r.name.toLowerCase())
   ).length;
 
   const heroPath = 'assets/hero.svg';
