@@ -63,7 +63,7 @@
       <text x="15" y="41" fill="#8b949e" font-size="11.5" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif">Fei-Craft 联合维护</text>
 
       <rect x="188" y="0" width="144" height="52" rx="12" fill="#161b22" fill-opacity="0.84" stroke="#2b3342" stroke-width="1"/>
-      <text id="kpi-active" x="203" y="23" fill="#3fb950" font-size="15.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, monospace">14 Active</text>
+      <text id="kpi-active" x="203" y="23" fill="#3fb950" font-size="15.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, monospace">15 Active</text>
       <text x="203" y="41" fill="#8b949e" font-size="11.5" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif">活跃项目</text>
 
       <rect x="344" y="0" width="194" height="52" rx="12" fill="#161b22" fill-opacity="0.84" stroke="#2b3342" stroke-width="1"/>
