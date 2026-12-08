@@ -61,11 +61,11 @@
 <!-- RECENT:START -->
 <!-- 下面这段由 .github/workflows/profile.yml 每天自动更新，手动改会被覆盖 -->
 ```text
-8fb8f49  margo          Add read-only draft publication preview (#114)
-6da0322  margo          serve: add offline daemon smoke test (#116)
-096cc31  gemini-pstack  docs(readme): provide bilingual READMEs defaulting to Simpl…
-fc9a031  gemini-pstack  feat(install): add Gemini App INSTALL.md runbook, refresh R…
-94d8118  gemini-pstack  feat(workflows): add pstack update workflow and unified com…
+d9f23e3  margo  perf: 降低审查对本机的资源占用，并增加本机资源观测 (#141)
+22b5583  margo  fix(store): decode usage.json keys and repair the v11 usage…
+3a52521  margo  refactor(api,tray): 草稿列表改为摘要，托盘按需加载完整草稿 (#139)
+e7d2132  margo  refactor(store,api): 持久状态目录、usage 落库与 SQL 聚合指标、任务列表分页 (#138)
+462ff89  margo  feat(config,cli,tray): 显示有效配置、覆盖来源和默认值 (#137)
 ```
 <!-- RECENT:END -->
 
