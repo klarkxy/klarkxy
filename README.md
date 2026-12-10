@@ -61,11 +61,11 @@
 <!-- RECENT:START -->
 <!-- 下面这段由 .github/workflows/profile.yml 每天自动更新，手动改会被覆盖 -->
 ```text
-76dace7  margo          重构运行时：单一写者 engine 与文件型状态存储 (#143)
-0b9a93a  margo          refactor(tray): 精简各页面信息，减少重复与噪音 (#142)
-13c6a6b  gemini-pstack  feat(skill): add pstack man (/man) zero-tool speechless che…
-d9f23e3  margo          perf: 降低审查对本机的资源占用，并增加本机资源观测 (#141)
-22b5583  margo          fix(store): decode usage.json keys and repair the v11 usage…
+3e7a7d1  margo          重构配置流程：按依赖顺序配置供应商、密钥与模型，支持界面内验证 (#145)
+e40835c  margo          docs: 精简中英文 README 与全仓库注释，移除易漂移内容
+6161871  gemini-pstack  fix(schedules): enforce line-1 @GitHub MCP Server @pstack a…
+0b78af3  margo          托盘界面改版：围绕待处理流程重设计 + 审查注明 AI 生成 (#144)
+f554739  margo          docs(readme,tray,cli): polish English/Chinese docs and unif…
 ```
 <!-- RECENT:END -->
 
