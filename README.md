@@ -61,11 +61,11 @@
 <!-- RECENT:START -->
 <!-- 下面这段由 .github/workflows/profile.yml 每天自动更新，手动改会被覆盖 -->
 ```text
-f559012  margo  Allow deliberate repeat manual reviews for an accepted PR
-958e70d  margo  Keep manual review results within their submitting form ses…
-98539ab  margo  Align pending counts and scope manual review receipts to th…
-4f475b9  margo  Index pending draft pages for tray refresh
-aff5e01  margo  Integrate attention actions and explicit Apply with tray re…
+20dee5a  minimax-vscode  🔖 chore(release): 2.9.0
+e5cfd8d  margo           Sync master after repository picker and preview integration…
+3a750c2  minimax-vscode  🐛 fix(server-tools): 按 review 收敛准入、续跑状态与截断提示
+7880eaf  margo           Sync master after settings prerequisites (#203)
+1582d7d  margo           Sync master after settings prerequisites (#202)
 ```
 <!-- RECENT:END -->
 
