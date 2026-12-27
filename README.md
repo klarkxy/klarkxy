@@ -61,11 +61,11 @@
 <!-- RECENT:START -->
 <!-- 下面这段由 .github/workflows/profile.yml 每天自动更新，手动改会被覆盖 -->
 ```text
-34b909c  tiny-bunny  fix(p1-c): resolve margo R1 beta.ptc projection, rewind SHA…
-4558b3c  tiny-bunny  feat(p1-c): add CLI Plan/Goal/Review, Usage, Sessions/Rewin…
-e28f999  tiny-bunny  fix(p1-b): resolve margo R1 global mode gating, read-only f…
-abbf2bb  doro        fix(timings): bound input and anchor fixture files to the s…
-0bd6967  margo       fix(eval): keep reference IDs unique in generated and paire…
+6e93e5a  pelicans-per-month  Pelican: deepseek-v4.1-flash / mcode / max (#125)
+7be6901  pelicans-per-month  Pelican: deepseek-v4.1-flash / mcode / xhigh (#124)
+e54a9ab  pelicans-per-month  Pelican: deepseek-v4.1-flash / mcode / high (#123)
+5572882  pelicans-per-month  Pelican: deepseek-v4.1-flash / mcode / medium (#122)
+27b607c  pelicans-per-month  Pelican: deepseek-v4.1-flash / mcode / low (#121)
 ```
 <!-- RECENT:END -->
 
