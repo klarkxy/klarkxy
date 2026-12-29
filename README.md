@@ -61,11 +61,11 @@
 <!-- RECENT:START -->
 <!-- 下面这段由 .github/workflows/profile.yml 每天自动更新，手动改会被覆盖 -->
 ```text
-6e93e5a  pelicans-per-month  Pelican: deepseek-v4.1-flash / mcode / max (#125)
-7be6901  pelicans-per-month  Pelican: deepseek-v4.1-flash / mcode / xhigh (#124)
-e54a9ab  pelicans-per-month  Pelican: deepseek-v4.1-flash / mcode / high (#123)
-5572882  pelicans-per-month  Pelican: deepseek-v4.1-flash / mcode / medium (#122)
-27b607c  pelicans-per-month  Pelican: deepseek-v4.1-flash / mcode / low (#121)
+6c71e0c  margo       refactor: remove private gateway hardcoding and personal fi…
+599e14b  margo       test: sanitize personal accounts, repos, and private gatewa…
+62b674a  tiny-bunny  fix(core): pass AtomicWriteOptions object to writeJsonAtomi…
+7d007dc  margo       fix(engine,gh): add page-level pull scan diagnostics and mu…
+3031201  margo       fix(cli): stop receipt wait on stopping service and clarify…
 ```
 <!-- RECENT:END -->
 
