@@ -61,11 +61,11 @@
 <!-- RECENT:START -->
 <!-- 下面这段由 .github/workflows/profile.yml 每天自动更新，手动改会被覆盖 -->
 ```text
-aad707e  tiny-bunny  fix(renderer): address Margo P2 review findings for WP-UI-2
-d8065be  tiny-bunny  feat(renderer,electron): restructure desktop IA, split mono…
-6236392  tiny-bunny  fix(swarm): address P2 margo review findings (unconfirmed-e…
-5472524  tiny-bunny  fix(swarm,workers): address PR #91 margo review findings
-061823c  tiny-bunny  fix(swarm,workers,electron): harden swarm state machine, li…
+9d709b9  pelicans-per-month  Pelican Batch (10): gpt-6.1-terra / codex-cli (#292)
+2c2ed24  pelicans-per-month  Pelican Batch (3): gpt-6.1-terra / codex-cli (#293)
+8bb36a8  pelicans-per-month  Pelican Batch (9): gpt-6.2-sol / codex-cli (#290)
+eeafd7e  pelicans-per-month  Pelican Batch (6): gemini-4-carbon / agy-cli (#291)
+4eb8cea  margo               test(review): verify inherited reads survive incomplete rec…
 ```
 <!-- RECENT:END -->
 
